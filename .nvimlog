@@ -1,0 +1,11 @@
+WRN 2026-09-17T16:02:13.152 ?.45910    server_start:199: Failed to start server: operation not permitted: /var/folders/jr/9qmhmyl110z5vxqv5mk6rk9m0000gn/T/nvim.rachitsrivastava/T6oGo6/nvim.45910.0
+WRN 2026-10-06T16:30:15.582 ?.97467    server_start:199: Failed to start server: operation not permitted: /var/folders/jr/9qmhmyl110z5vxqv5mk6rk9m0000gn/T/nvim.rachitsrivastava/FKoEEg/nvim.97467.0
+WRN 2026-10-06T16:30:29.883 ?.97470    server_start:199: Failed to start server: operation not permitted: /var/folders/jr/9qmhmyl110z5vxqv5mk6rk9m0000gn/T/nvim.rachitsrivastava/XQwcbA/nvim.97470.0
+WRN 2026-10-06T16:30:45.770 ?.97475    server_start:199: Failed to start server: operation not permitted: /var/folders/jr/9qmhmyl110z5vxqv5mk6rk9m0000gn/T/nvim.rachitsrivastava/CqPfjp/nvim.97475.0
+WRN 2026-10-06T16:31:08.410 ?.97482    server_start:199: Failed to start server: operation not permitted: /var/folders/jr/9qmhmyl110z5vxqv5mk6rk9m0000gn/T/nvim.rachitsrivastava/sKtUlR/nvim.97482.0
+WRN 2026-10-13T22:30:21.553 ?.25853    server_start:199: Failed to start server: operation not permitted: /var/folders/jr/9qmhmyl110z5vxqv5mk6rk9m0000gn/T/nvim.501/yKpPdc/nvim.25853.0
+WRN 2026-10-13T22:31:53.266 ?.28706    server_start:199: Failed to start server: operation not permitted: /var/folders/jr/9qmhmyl110z5vxqv5mk6rk9m0000gn/T/nvim.501/kBhvzX/nvim.28706.0
+WRN 2026-10-14T01:04:58.305 ?.46961    server_start:199: Failed to start server: operation not permitted: /var/folders/jr/9qmhmyl110z5vxqv5mk6rk9m0000gn/T/nvim.501/Yhkc1k/nvim.46961.0
+WRN 2026-10-14T09:28:16.784 ?.91669    server_start:199: Failed to start server: operation not permitted: /var/folders/jr/9qmhmyl110z5vxqv5mk6rk9m0000gn/T/nvim.501/Ec44cn/nvim.91669.0
+WRN 2026-10-14T09:41:48.765 ?.34266    server_start:199: Failed to start server: operation not permitted: /var/folders/jr/9qmhmyl110z5vxqv5mk6rk9m0000gn/T/nvim.501/YdLzjx/nvim.34266.0
+WRN 2026-10-14T09:47:44.479 ?.37995    server_start:199: Failed to start server: operation not permitted: /var/folders/jr/9qmhmyl110z5vxqv5mk6rk9m0000gn/T/nvim.501/tjUWlL/nvim.37995.0

@@ -213,25 +213,22 @@ return {
 			rust_analyzer = {
 				settings = {
 					["rust-analyzer"] = {
-						cargo = { allFeatures = true },
-						checkOnSave = true,
-
-						rustfmt = {
-							enable = true,
+						-- Load the complete Cargo workspace, including code gated behind
+						-- features, non-default targets, build scripts and proc macros.
+						cargo = {
+							allTargets = true,
+							buildScripts = { enable = true },
+							features = "all",
 						},
+						checkOnSave = true,
+						procMacro = { enable = true },
 					},
 				},
 			},
 
-			-- ✅ Solidity (solidity-ls / vscode-solidity)
-			solidity_ls = {
-				root_dir = function(bufnr, on_dir)
-					local fname = vim.api.nvim_buf_get_name(bufnr)
-					local markers = { "foundry.toml", "hardhat.config.js", "hardhat.config.ts", "remappings.txt", ".git" }
-					local root = vim.fs.root(bufnr, markers)
-					on_dir(root or vim.fs.dirname(fname))
-				end,
-			},
+			-- Solidity server from Nomic Foundation. Unlike `solidity_ls`, this
+			-- does not run vscode-solidity's bundled Solhint integration.
+			solidity_ls_nomicfoundation = {},
 
 			-- ✅ Lua
 			lua_ls = {

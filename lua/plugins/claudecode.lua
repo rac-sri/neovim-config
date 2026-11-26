@@ -6,7 +6,7 @@ return {
 		{ "<leader>c", nil, desc = "AI/Claude Code" },
 		{ "<leader>cp", "<cmd>ClaudeCode<cr>", desc = "Toggle Claude" },
 		{ "<leader>cf", "<cmd>ClaudeCodeFocus<cr>", desc = "Focus Claude" },
-		{ "<leader>ca", "<cmd>ClaudeCode --resume<cr>", desc = "Resume Claude" },
+		{ "<leader>cr", "<cmd>ClaudeCode --resume<cr>", desc = "Resume Claude" },
 		{ "<leader>cc", "<cmd>ClaudeCode --continue<cr>", desc = "Continue Claude" },
 		{ "<leader>cb", "<cmd>ClaudeCodeAdd %<cr>", desc = "Add current buffer" },
 		{ "<leader>cs", "<cmd>ClaudeCodeSend<cr>", mode = "v", desc = "Send to Claude" },

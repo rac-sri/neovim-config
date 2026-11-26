@@ -20,6 +20,7 @@ require("lazy").setup({
 	require("plugins.bufferline"),
 	require("plugins.lualine"),
 	require("plugins.treesitter"),
+	require("plugins.markview"),
 	require("plugins.telescope"),
 	require("plugins.lsp"),
 	require("plugins.autocompletion"),
@@ -32,13 +33,13 @@ require("lazy").setup({
 	require("plugins.nvim-scrollbar"),
 	require("plugins.yazi"),
 	require("plugins.tabby"),
-	require("plugins.gemini"),
 	require("plugins.lazy-git"),
 	-- require("plugins.avante"),
 	-- require("plugins.copilot"),
 	require("plugins.claudecode"),
 	require("plugins.smear"),
 	require("plugins.opencode"),
+	require("plugins.preview-svg"),
 })
 
 -- The line beneath this is called `modeline`. See `:help modeline`

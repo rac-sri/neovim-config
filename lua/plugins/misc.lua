@@ -24,8 +24,29 @@ return {
     -- Autoclose parentheses, brackets, quotes, etc.
     'windwp/nvim-autopairs',
     event = 'InsertEnter',
-    config = true,
-    opts = {},
+    opts = { enable_check_bracket_line = false },
+    config = function(_, opts)
+      local autopairs = require('nvim-autopairs')
+      local Rule = require('nvim-autopairs.rule')
+      local cond = require('nvim-autopairs.conds')
+      autopairs.setup(opts)
+
+      -- Pair brackets even before existing text; retain quote safeguards.
+      for _, char in ipairs({ '(', '[', '{' }) do
+        autopairs.get_rules(char)[1]:with_pair(function() return true end, 1)
+      end
+
+      -- Allow tags and generics, but skip spaced comparisons and operators.
+      autopairs.add_rule(Rule('<', '>')
+        :with_move(cond.after_text('>'))
+        :with_pair(function(context)
+          if context.line:sub(1, context.col - 1):match('%S%s+$') then
+            return false
+          end
+        end)
+        :with_pair(cond.not_before_text('<'))
+        :with_pair(cond.not_after_text('=')))
+    end,
   },
   {
     -- Highlight todo, notes, etc in comments
